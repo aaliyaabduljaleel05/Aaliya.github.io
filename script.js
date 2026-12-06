@@ -1,8 +1,8 @@
 // Update these values with your own contact details before publishing.
 const portfolioContact = {
-  email: "YOUR_EMAIL@example.com",
-  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/",
-  github: "https://github.com/YOUR-GITHUB-USERNAME"
+  email: "aaliyaabduljaleel@gmail.com",
+  linkedin: "https://www.linkedin.com/in/aaliyaabduljaleel",
+  github: "https://github.com/aaliyaabduljaleel05"
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
