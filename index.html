@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aaliya Abdul Jaleel — Computer Science and Engineering student portfolio">
+  <title>Aaliya Abdul Jaleel | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <nav class="nav">
+    <a class="logo" href="#home">AA<span>.</span></a>
+    <button class="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <div class="links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact" class="contact-link">Contact ↗</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap" id="home">
+    <div class="hero-copy">
+      <p class="eyebrow">COMPUTER SCIENCE & ENGINEERING STUDENT</p>
+      <h1>Hi, I'm <span>Aaliya Abdul Jaleel.</span></h1>
+      <h2>Learning, building & creating with technology.</h2>
+      <p class="intro">I'm a BTech Computer Science and Engineering student under APJ Abdul Kalam Technological University (KTU), Kerala. I'm interested in Python development, machine learning, natural language processing and useful web applications.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+      <p class="location">⌖ Kerala, India · Open to learning opportunities</p>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="ring ring1"></div><div class="ring ring2"></div><div class="monogram">AA</div><span class="bubble b1">PYTHON</span><span class="bubble b2">AI / ML</span><span class="bubble b3">&lt;/&gt;</span></div>
+  </section>
 
+  <section class="section wrap" id="about">
+    <p class="eyebrow">01 / ABOUT ME</p><h2 class="section-title">Curious by nature.<br><span>Driven to build.</span></h2>
+    <div class="about-box"><p>I am pursuing a Bachelor of Technology in Computer Science and Engineering under KTU. I enjoy learning how software systems work and applying concepts through academic and personal projects.</p><p>My interests include Python programming, machine learning, NLP and building practical web-based platforms. I value continuous learning, problem-solving and creating technology that can make everyday tasks easier.</p></div>
+  </section>
+
+  <section class="section shade" id="skills"><div class="wrap">
+    <p class="eyebrow">02 / MY TOOLKIT</p><h2 class="section-title">Skills & <span>technologies.</span></h2>
+    <div class="cards skills">
+      <article class="card"><div class="symbol">⌘</div><h3>Programming & Web</h3><div class="tags"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span></div></article>
+      <article class="card"><div class="symbol">✳</div><h3>Machine Learning & NLP</h3><div class="tags"><span>Machine Learning</span><span>NLP</span><span>TF-IDF</span><span>Multinomial Naive Bayes</span></div></article>
+      <article class="card"><div class="symbol">▦</div><h3>Tools & Concepts</h3><div class="tags"><span>Gradio</span><span>DBMS</span><span>UML</span><span>System Design</span></div></article>
+    </div>
+    <p class="note">Skills reflect technologies and concepts explored through coursework and project work.</p>
+  </div></section>
+
+  <section class="section wrap" id="projects">
+    <p class="eyebrow">03 / SELECTED WORK</p><h2 class="section-title">Projects with <span>purpose.</span></h2>
+    <div class="cards projects">
+      <article class="card project"><div class="project-head"><b>01</b><small>PYTHON · MACHINE LEARNING · NLP</small></div><div class="project-art spam">✉<span>Message analysis</span></div><h3>Email Spam Detector</h3><p>Developed an application to classify emails as Spam or Genuine using the Multinomial Naive Bayes algorithm. Used TF-IDF vectorization and the Enron Spam Email Dataset for training and evaluation. Built a Gradio interface supporting pasted email content and .txt / .eml uploads.</p><div class="tags"><span>Python</span><span>TF-IDF</span><span>Gradio</span><span>Naive Bayes</span></div></article>
+      <article class="card project"><div class="project-head"><b>02</b><small>AI · ACADEMIC COLLABORATION</small></div><div class="project-art collab">✳<span>Connect · Learn · Create</span></div><h3>CollabX 2.0</h3><p>AI-powered smart academic collaboration ecosystem concept designed to support collaboration among learners. Project work includes system architecture, data-flow modelling and UML-based design.</p><div class="tags"><span>AI Concepts</span><span>System Design</span><span>UML</span></div></article>
+      <article class="card project"><div class="project-head"><b>03</b><small>WEB PLATFORM · COMMUNITY</small></div><div class="project-art skill">↗<span>Skills shared together</span></div><h3>SkillLink</h3><p>Community skill-sharing platform concept connecting learners and mentors. Planned features include workshops, free or paid learning opportunities, location discovery and QR-based registration verification.</p><div class="tags"><span>Node.js</span><span>Express.js</span><span>DBMS</span></div></article>
+    </div>
+  </section>
+
+  <section class="section shade" id="education"><div class="wrap">
+    <p class="eyebrow">04 / EDUCATION</p><h2 class="section-title">My learning <span>journey.</span></h2>
+    <div class="education card"><div class="symbol">✦</div><div><small>UNDERGRADUATE · ONGOING</small><h3>Bachelor of Technology</h3><p>Computer Science and Engineering</p><p>APJ Abdul Kalam Technological University (KTU), Kerala</p></div></div>
+  </div></section>
+
+  <section class="section wrap" id="contact">
+    <div class="contact-panel"><p class="eyebrow">05 / GET IN TOUCH</p><h2>Let's build something<br><span>meaningful.</span></h2><p>I'm interested in internships, learning opportunities and meaningful collaborations. Feel free to connect.</p>
+      <div class="actions"><a class="btn primary" id="email" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a><a class="btn secondary" id="linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" id="github" href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <p class="note">Update your email and social profile links in <code>script.js</code> before publishing.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer"><a class="logo" href="#home">AA<span>.</span></a><p>Designed & built by Aaliya Abdul Jaleel</p><p>© <span id="year"></span></p></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
